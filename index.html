@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Brain Trainer</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="top-bar">
+<h2 id="welcome"></h2>
+<button onclick="logout()">Logout</button>
+</div>
+
+<div class="progress-card">
+
+<div>
+🔥 <span id="streak">0</span>
+<p>Day Streak</p>
+</div>
+
+<div>
+⚡ <span id="daily">0</span>/3
+<p>Daily Goal</p>
+</div>
+
+</div>
+
+<h3>Skill Levels</h3>
+
+<div class="skills">
+
+<div class="skill memory">
+🧠
+<h4>Memory</h4>
+<p>Level 1</p>
+</div>
+
+<div class="skill math">
+🧮
+<h4>Math</h4>
+<p>Level 1</p>
+</div>
+
+<div class="skill vocab">
+📖
+<h4>Vocabulary</h4>
+<p>Level 1</p>
+</div>
+
+</div>
+
+<h3>Today's Training</h3>
+
+<div class="question-box">
+
+<p id="question">Click Start</p>
+
+<input type="text" id="answer" placeholder="Type your answer">
+
+<button onclick="checkAnswer()">Submit</button>
+
+<button onclick="startGame()">Start</button>
+
+</div>
+
+</div>
+
+<script src="ai.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
